@@ -20,7 +20,7 @@
     "devDependencies": {
         "@biomejs/biome": "^2.6.8",
         "@wordpress/env": "^12.2.0",
-        "@wp-playground/cli": "^3.1.65"
+        "@wp-playground/cli": "^3.1.66"
     },
     "overrides": {
         "isomorphic-git": "^1.38.6",
