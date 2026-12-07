@@ -2,35 +2,35 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-07T23:09:02+00:00\n"
 "Project-Id-Version: ZuidWest Pangram 0.2.0\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-pangram/issues\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-18T20:41:54+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: zw-pangram\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: zw-pangram.php
+#: zw-pangram.php:3
 msgid "ZuidWest Pangram"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: zw-pangram.php
+#: zw-pangram.php:4
 msgid "https://github.com/oszuidwest/zw-pangram"
 msgstr ""
 
 #. Description of the plugin
-#: zw-pangram.php
+#: zw-pangram.php:5
 msgid "Scores existing posts with the Pangram Labs AI text detector via its bulk API and reports the results in wp-admin."
 msgstr ""
 
 #. Author of the plugin
-#: zw-pangram.php
+#: zw-pangram.php:9
 msgid "Streekomroep ZuidWest"
 msgstr ""
 
@@ -53,7 +53,7 @@ msgid "Paused by an administrator."
 msgstr ""
 
 #: src/Admin/AdminPage.php:38
-#: src/Admin/AdminPage.php:167
+#: src/Admin/AdminPage.php:166
 msgid "Pangram AI detection"
 msgstr ""
 
@@ -65,42 +65,42 @@ msgstr ""
 msgid "Results per page"
 msgstr ""
 
-#: src/Admin/AdminPage.php:106
+#: src/Admin/AdminPage.php:105
 msgid "Testing connection..."
 msgstr ""
 
-#: src/Admin/AdminPage.php:107
+#: src/Admin/AdminPage.php:106
 msgid "Connection OK. Pangram 4 is available."
 msgstr ""
 
-#: src/Admin/AdminPage.php:108
+#: src/Admin/AdminPage.php:107
 msgid "Connection failed:"
 msgstr ""
 
-#: src/Admin/AdminPage.php:121
+#: src/Admin/AdminPage.php:120
 #: src/Admin/Ajax.php:36
 #: src/Admin/Ajax.php:66
 msgid "Permission denied."
 msgstr ""
 
-#: src/Admin/AdminPage.php:152
+#: src/Admin/AdminPage.php:151
 msgid "You do not have permission to view this page."
 msgstr ""
 
-#: src/Admin/AdminPage.php:156
+#: src/Admin/AdminPage.php:155
 #: src/Plugin.php:31
 msgid "ZuidWest Pangram could not create its database table. See the error log and your database permissions."
 msgstr ""
 
-#: src/Admin/AdminPage.php:162
+#: src/Admin/AdminPage.php:161
 msgid "Results"
 msgstr ""
 
-#: src/Admin/AdminPage.php:163
+#: src/Admin/AdminPage.php:162
 msgid "Scan"
 msgstr ""
 
-#: src/Admin/AdminPage.php:164
+#: src/Admin/AdminPage.php:163
 msgid "Settings"
 msgstr ""
 
@@ -113,7 +113,7 @@ msgid "Pangram 4 is not available for this API key."
 msgstr ""
 
 #. translators: %d: user ID
-#: src/Admin/AuthorStats.php:59
+#: src/Admin/AuthorStats.php:60
 #, php-format
 msgid "User #%d"
 msgstr ""
@@ -138,7 +138,6 @@ msgstr ""
 msgid "The queue tick last ran %s ago. WP-Cron only runs on page views; consider a system cron."
 msgstr ""
 
-#. translators: %s: reason
 #: src/Admin/Notices.php:45
 #, php-format
 msgid "The queue was paused automatically: %s"
@@ -198,215 +197,215 @@ msgstr ""
 msgid "Stored response text removed from %d rows."
 msgstr ""
 
-#: src/Admin/ResultDetails.php:57
+#: src/Admin/ResultDetails.php:59
 msgid "Result details"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:59
+#: src/Admin/ResultDetails.php:61
 msgid "No stored Pangram result for this post."
 msgstr ""
 
-#: src/Admin/ResultDetails.php:68
+#: src/Admin/ResultDetails.php:70
 msgid "Back to results"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:91
-#: src/Admin/ScanTab.php:177
+#: src/Admin/ResultDetails.php:93
+#: src/Admin/ScanTab.php:179
 msgid "Post"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:95
-#: src/Admin/ResultsListTable.php:151
+#: src/Admin/ResultDetails.php:97
+#: src/Admin/ResultsListTable.php:154
 msgid "View"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:98
-#: src/Admin/ResultsListTable.php:142
+#: src/Admin/ResultDetails.php:100
+#: src/Admin/ResultsListTable.php:145
 msgid "stale"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:99
-#: src/Admin/ResultsListTable.php:143
+#: src/Admin/ResultDetails.php:101
+#: src/Admin/ResultsListTable.php:146
 msgid "Content changed after this scan"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:106
-#: src/Admin/ResultsListTable.php:45
+#: src/Admin/ResultDetails.php:108
+#: src/Admin/ResultsListTable.php:48
 #: src/Admin/ResultsTab.php:74
 msgid "Author"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:110
-#: src/Admin/ResultsListTable.php:46
+#: src/Admin/ResultDetails.php:112
+#: src/Admin/ResultsListTable.php:49
 msgid "Published"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:115
-#: src/Admin/ResultsListTable.php:52
-#: src/Admin/ResultsListTable.php:107
+#: src/Admin/ResultDetails.php:117
+#: src/Admin/ResultsListTable.php:55
+#: src/Admin/ResultsListTable.php:110
 msgid "Status"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:128
-#: src/Admin/ResultDetails.php:218
-#: src/Admin/ResultsListTable.php:47
-#: src/Admin/ResultsListTable.php:101
+#: src/Admin/ResultDetails.php:130
+#: src/Admin/ResultDetails.php:220
+#: src/Admin/ResultsListTable.php:50
+#: src/Admin/ResultsListTable.php:104
 msgid "Label"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:134
-#: src/Admin/ResultsListTable.php:51
+#: src/Admin/ResultDetails.php:136
+#: src/Admin/ResultsListTable.php:54
 msgid "Result"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:140
+#: src/Admin/ResultDetails.php:142
 msgid "Assessment"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:146
+#: src/Admin/ResultDetails.php:148
 msgid "Share of text"
 msgstr ""
 
 #. translators: 1: AI share, 2: AI-assisted share, 3: human share
-#: src/Admin/ResultDetails.php:151
+#: src/Admin/ResultDetails.php:153
 #, php-format
 msgid "AI %1$s, AI-assisted %2$s, human %3$s"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:162
-#: src/Admin/ResultDetails.php:203
+#: src/Admin/ResultDetails.php:164
+#: src/Admin/ResultDetails.php:205
 msgid "Segments"
 msgstr ""
 
 #. translators: 1: AI segments, 2: AI-assisted segments, 3: human segments
-#: src/Admin/ResultDetails.php:167
+#: src/Admin/ResultDetails.php:169
 #, php-format
 msgid "%1$d AI, %2$d AI-assisted, %3$d human"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:178
+#: src/Admin/ResultDetails.php:180
 #: src/Admin/SettingsTab.php:61
 msgid "Model"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:184
+#: src/Admin/ResultDetails.php:186
 #: src/Admin/ResultsTab.php:75
 msgid "Scanned"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:192
-#: src/Admin/ResultsListTable.php:158
-#: src/Admin/ScanTab.php:94
+#: src/Admin/ResultDetails.php:194
+#: src/Admin/ResultsListTable.php:161
+#: src/Admin/ScanTab.php:95
 msgid "Rescan"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:205
+#: src/Admin/ResultDetails.php:207
 msgid "The response of this scan is not stored."
 msgstr ""
 
-#: src/Admin/ResultDetails.php:210
+#: src/Admin/ResultDetails.php:212
 msgid "The stored response contains no segment breakdown."
 msgstr ""
 
-#: src/Admin/ResultDetails.php:219
+#: src/Admin/ResultDetails.php:221
 msgid "Confidence"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:220
+#: src/Admin/ResultDetails.php:222
 msgid "AI assistance"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:221
+#: src/Admin/ResultDetails.php:223
 msgid "Humanized"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:222
+#: src/Admin/ResultDetails.php:224
 msgid "Words"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:223
+#: src/Admin/ResultDetails.php:225
 msgid "Characters"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:224
+#: src/Admin/ResultDetails.php:226
 msgid "Text"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:241
+#: src/Admin/ResultDetails.php:243
 msgid "Yes"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:241
+#: src/Admin/ResultDetails.php:243
 msgid "No"
 msgstr ""
 
-#: src/Admin/ResultDetails.php:250
+#: src/Admin/ResultDetails.php:252
 msgid "Segment text is not stored. Enable \"Store the full response\" in the settings to keep it for future scans."
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:44
+#: src/Admin/ResultsListTable.php:47
 msgid "Title"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:48
+#: src/Admin/ResultsListTable.php:51
 #: src/Admin/ResultsTab.php:78
-#: src/Admin/StatusLabels.php:58
+#: src/Admin/StatusLabels.php:61
 msgid "AI"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:49
-#: src/Admin/StatusLabels.php:74
+#: src/Admin/ResultsListTable.php:52
+#: src/Admin/StatusLabels.php:77
 msgid "AI-assisted"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:50
+#: src/Admin/ResultsListTable.php:53
 #: src/Admin/ResultsTab.php:80
-#: src/Admin/StatusLabels.php:60
+#: src/Admin/StatusLabels.php:63
 msgid "Human"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:85
+#: src/Admin/ResultsListTable.php:88
 msgid "No scanned posts match the current filters."
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:102
+#: src/Admin/ResultsListTable.php:105
 msgid "All labels"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:108
+#: src/Admin/ResultsListTable.php:111
 msgid "All statuses"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:117
+#: src/Admin/ResultsListTable.php:120
 msgid "All authors"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:122
+#: src/Admin/ResultsListTable.php:125
 msgid "Published from"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:123
-#: src/Admin/ScanTab.php:67
+#: src/Admin/ResultsListTable.php:126
+#: src/Admin/ScanTab.php:68
 msgid "Published until"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:124
+#: src/Admin/ResultsListTable.php:127
 msgid "Stale only"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:125
+#: src/Admin/ResultsListTable.php:128
 msgid "Filter"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:145
+#: src/Admin/ResultsListTable.php:148
 msgid "Why is this result stale?"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:149
+#: src/Admin/ResultsListTable.php:152
 msgid "Details"
 msgstr ""
 
-#: src/Admin/ResultsListTable.php:194
+#: src/Admin/ResultsListTable.php:197
 msgid "View error details"
 msgstr ""
 
@@ -445,135 +444,135 @@ msgid "Avg. AI-assisted"
 msgstr ""
 
 #: src/Admin/ResultsTab.php:79
-#: src/Admin/StatusLabels.php:59
+#: src/Admin/StatusLabels.php:62
 msgid "Mix"
 msgstr ""
 
-#: src/Admin/ScanTab.php:38
+#: src/Admin/ScanTab.php:39
 msgid "Add posts to the queue"
 msgstr ""
 
-#: src/Admin/ScanTab.php:39
+#: src/Admin/ScanTab.php:40
 msgid "The full text of every selected post is sent to Pangram Labs. Only post types and statuses enabled in the settings can be selected."
 msgstr ""
 
-#: src/Admin/ScanTab.php:45
+#: src/Admin/ScanTab.php:46
 #: src/Admin/SettingsTab.php:82
 msgid "Post types"
 msgstr ""
 
-#: src/Admin/ScanTab.php:54
+#: src/Admin/ScanTab.php:55
 #: src/Admin/SettingsTab.php:91
 msgid "Post statuses"
 msgstr ""
 
-#: src/Admin/ScanTab.php:63
+#: src/Admin/ScanTab.php:64
 msgid "Published between"
 msgstr ""
 
-#: src/Admin/ScanTab.php:68
+#: src/Admin/ScanTab.php:69
 msgid "Both bounds are inclusive and use the post date. Leave empty for all."
 msgstr ""
 
-#: src/Admin/ScanTab.php:72
+#: src/Admin/ScanTab.php:73
 msgid "Authors"
 msgstr ""
 
-#: src/Admin/ScanTab.php:79
+#: src/Admin/ScanTab.php:80
 msgid "Leave empty for all authors."
 msgstr ""
 
-#: src/Admin/ScanTab.php:83
+#: src/Admin/ScanTab.php:84
 msgid "Categories"
 msgstr ""
 
-#: src/Admin/ScanTab.php:90
+#: src/Admin/ScanTab.php:91
 msgid "Leave empty for all categories."
 msgstr ""
 
-#: src/Admin/ScanTab.php:96
+#: src/Admin/ScanTab.php:97
 msgid "Force a rescan of posts whose content did not change (costs credits)"
 msgstr ""
 
-#: src/Admin/ScanTab.php:100
+#: src/Admin/ScanTab.php:101
 msgid "Add to queue"
 msgstr ""
 
-#: src/Admin/ScanTab.php:112
+#: src/Admin/ScanTab.php:114
 msgid "Queue"
 msgstr ""
 
 #. translators: 1: bulk ID, 2: status, 3: item count, 4: results processed, 5: age
-#: src/Admin/ScanTab.php:124
+#: src/Admin/ScanTab.php:126
 #, php-format
 msgid "Open job %1$s: %2$s, %3$d items, %4$d results processed, submitted %5$s ago."
 msgstr ""
 
-#: src/Admin/ScanTab.php:133
+#: src/Admin/ScanTab.php:135
 msgid "No open Pangram job."
 msgstr ""
 
-#: src/Admin/ScanTab.php:138
+#: src/Admin/ScanTab.php:140
 msgid "Paused."
 msgstr ""
 
-#: src/Admin/ScanTab.php:144
+#: src/Admin/ScanTab.php:146
 msgid "Resume queue"
 msgstr ""
 
-#: src/Admin/ScanTab.php:146
+#: src/Admin/ScanTab.php:148
 msgid "Pause queue"
 msgstr ""
 
-#: src/Admin/ScanTab.php:148
+#: src/Admin/ScanTab.php:150
 msgid "Run tick now"
 msgstr ""
 
-#: src/Admin/ScanTab.php:149
+#: src/Admin/ScanTab.php:151
 msgid "Clear queue"
 msgstr ""
 
-#: src/Admin/ScanTab.php:154
+#: src/Admin/ScanTab.php:156
 msgid "requeue rows"
 msgstr ""
 
-#: src/Admin/ScanTab.php:155
+#: src/Admin/ScanTab.php:157
 msgid "mark rows failed"
 msgstr ""
 
-#: src/Admin/ScanTab.php:156
+#: src/Admin/ScanTab.php:158
 msgid "Abandon open job"
 msgstr ""
 
-#: src/Admin/ScanTab.php:169
+#: src/Admin/ScanTab.php:171
 msgid "Error log"
 msgstr ""
 
-#: src/Admin/ScanTab.php:171
+#: src/Admin/ScanTab.php:173
 msgid "No errors logged."
 msgstr ""
 
-#: src/Admin/ScanTab.php:175
+#: src/Admin/ScanTab.php:177
 msgid "Time (UTC)"
 msgstr ""
 
-#: src/Admin/ScanTab.php:176
+#: src/Admin/ScanTab.php:178
 msgid "HTTP"
 msgstr ""
 
-#: src/Admin/ScanTab.php:178
+#: src/Admin/ScanTab.php:180
 msgid "Job"
 msgstr ""
 
-#: src/Admin/ScanTab.php:179
+#: src/Admin/ScanTab.php:181
 msgid "Message"
 msgstr ""
 
-#: src/Admin/ScanTab.php:195
+#: src/Admin/ScanTab.php:197
 msgid "Response body"
 msgstr ""
 
-#: src/Admin/ScanTab.php:202
+#: src/Admin/ScanTab.php:204
 msgid "Clear log"
 msgstr ""
 
@@ -645,70 +644,70 @@ msgstr ""
 msgid "Purge stored response text"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:25
+#: src/Admin/StatusLabels.php:28
 msgid "OK"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:26
-#: src/Admin/StatusLabels.php:44
-#: src/Admin/StatusLabels.php:106
+#: src/Admin/StatusLabels.php:29
+#: src/Admin/StatusLabels.php:47
+#: src/Admin/StatusLabels.php:109
 msgid "Failed"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:27
-#: src/Admin/StatusLabels.php:45
+#: src/Admin/StatusLabels.php:30
+#: src/Admin/StatusLabels.php:48
 msgid "Skipped"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:40
+#: src/Admin/StatusLabels.php:43
 msgid "Pending"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:41
+#: src/Admin/StatusLabels.php:44
 msgid "Processing"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:42
+#: src/Admin/StatusLabels.php:45
 msgid "Submitted"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:43
+#: src/Admin/StatusLabels.php:46
 msgid "Done"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:73
+#: src/Admin/StatusLabels.php:76
 msgid "AI-generated"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:75
+#: src/Admin/StatusLabels.php:78
 msgid "Human-written"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:88
+#: src/Admin/StatusLabels.php:91
 msgid "High"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:89
+#: src/Admin/StatusLabels.php:92
 msgid "Medium"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:90
+#: src/Admin/StatusLabels.php:93
 msgid "Low"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:103
+#: src/Admin/StatusLabels.php:106
 msgid "Queued"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:104
+#: src/Admin/StatusLabels.php:107
 msgid "Running"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:105
+#: src/Admin/StatusLabels.php:108
 msgid "Succeeded"
 msgstr ""
 
-#: src/Admin/StatusLabels.php:107
+#: src/Admin/StatusLabels.php:110
 msgid "Partially completed"
 msgstr ""
 
@@ -731,7 +730,7 @@ msgid "Pangram rejected the request while polling: %s"
 msgstr ""
 
 #. translators: %s: error message
-#: src/Cron/Tick.php:296
+#: src/Cron/Tick.php:292
 #, php-format
 msgid "Pangram rejected the submission: %s"
 msgstr ""
