@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/oszuidwest/zw-pangram
  * Description:       Scores existing posts with the Pangram Labs AI text detector via its bulk API and reports the results in wp-admin.
  * Version:           0.2.0
- * Requires at least: 7.1
+ * Requires at least: 7.2
  * Requires PHP:      8.4
  * Author:            Streekomroep ZuidWest
  * License:           GPL-2.0-or-later
