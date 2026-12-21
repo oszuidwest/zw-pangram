@@ -18,9 +18,9 @@
         "make-pot": "scripts/pot.sh"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.10",
-        "@wordpress/env": "^12.3.0",
-        "@wp-playground/cli": "^3.1.68"
+        "@biomejs/biome": "^2.6.11",
+        "@wordpress/env": "^12.4.1",
+        "@wp-playground/cli": "^3.1.71"
     },
     "overrides": {
         "isomorphic-git": "^1.38.6",
